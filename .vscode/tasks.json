@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Android: Run unit tests",
+      "type": "shell",
+      "command": "${workspaceFolder}\\gradlew.bat",
+      "args": ["testDebugUnitTest"],
+      "windows": {"command": "${workspaceFolder}\\gradlew.bat"},
+      "linux": {"command": "${workspaceFolder}/gradlew", "args": ["testDebugUnitTest"]},
+      "osx": {"command": "${workspaceFolder}/gradlew", "args": ["testDebugUnitTest"]},
+      "group": {"kind": "test", "isDefault": true},
+      "problemMatcher": []
+    },
+    {
+      "label": "Android: Build debug APK",
+      "type": "shell",
+      "command": "${workspaceFolder}\\gradlew.bat",
+      "args": ["assembleDebug"],
+      "windows": {"command": "${workspaceFolder}\\gradlew.bat"},
+      "linux": {"command": "${workspaceFolder}/gradlew", "args": ["assembleDebug"]},
+      "osx": {"command": "${workspaceFolder}/gradlew", "args": ["assembleDebug"]},
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
